@@ -1,0 +1,6 @@
+{
+  "name": "ConnectAI",
+  "description": "WhatsApp Business & Multi-Platform Business Process Automation Platform powered by Gemini API, Claude API routing, n8n, Zapier, Google Apps Script, and event-driven webhooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
